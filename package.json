@@ -1,0 +1,17 @@
+{
+  "name": "pi-agent-drip",
+  "version": "0.1.0",
+  "description": "Minimal delta streaming protocol for Pi coding agent sessions",
+  "main": "index.js",
+  "files": [
+    "lib-producer.js",
+    "lib-consumer.js",
+    "index.js"
+  ],
+  "keywords": ["pi", "streaming", "jsonl", "rpc", "agent"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaielvin/pi-agent-drip"
+  }
+}
